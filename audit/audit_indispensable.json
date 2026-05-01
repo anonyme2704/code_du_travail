@@ -1,0 +1,513 @@
+{
+  "total": 56,
+  "confirme": 54,
+  "declasse_facultatif": 2,
+  "declasse_supprimer": 0,
+  "erreur": 0,
+  "results": [
+    {
+      "section_id": "LEGISCTA000006178278",
+      "title": "Chapitre Ier : Interdictions.",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "AUTRE",
+      "raison": "Obligation explicite de la directive 2009/52/CE, non substituable.",
+      "tokens_in": 615,
+      "tokens_out": 1320
+    },
+    {
+      "section_id": "LEGISCTA000019860221",
+      "title": "Chapitre Ier : Echelon central.",
+      "verdict": "DECLASSER_FACULTATIF",
+      "categorie_nouveau_code": "AUTRE",
+      "raison": "Pas de lien direct avec la sécurité physique du travailleur ni obligation UE. Structure organisationnelle déléguable.",
+      "tokens_in": 727,
+      "tokens_out": 591
+    },
+    {
+      "section_id": "LEGISCTA000006178087",
+      "title": "Chapitre Ier : Principes et dispositions d'application.",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.3",
+      "raison": "Protection against ionizing radiation is a fundamental physical health risk, with strict EU directive obligations (2013/59/Euratom) and international standards. Cannot be flexibilized.",
+      "tokens_in": 938,
+      "tokens_out": 607
+    },
+    {
+      "section_id": "LEGISCTA000020627468",
+      "title": "Chapitre Ier : Prévention des risques d'exposition aux rayonnements ionisants.",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Risque grave et irréversible pour la santé physique; obligations issues de directives UE (2013/59/Euratom) non substituables.",
+      "tokens_in": 943,
+      "tokens_out": 308
+    },
+    {
+      "section_id": "LEGISCTA000006178073",
+      "title": "Chapitre Ier : Champ d'application.",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Définit le champ d'application des règles de santé et sécurité, nécessaire à l'uniformité et à la prévention.",
+      "tokens_in": 656,
+      "tokens_out": 308
+    },
+    {
+      "section_id": "LEGISCTA000006178094",
+      "title": "Chapitre VI : Dispositions particulières en cas de danger grave et imminent et d",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.6",
+      "raison": "Protection physique contre risques majeurs (nucléaire) nécessitant droit de retrait immédiat. Indispensable car santé/sécurité physique.",
+      "tokens_in": 644,
+      "tokens_out": 484
+    },
+    {
+      "section_id": "LEGISCTA000020082888",
+      "title": "Section 1 : Inspection du travail dans l'industrie, les commerces et les service",
+      "verdict": "DECLASSER_FACULTATIF",
+      "categorie_nouveau_code": "AUTRE",
+      "raison": "Organisation interne non imposée par directive UE ; ne relève pas directement de la santé/sécurité. Peut être allégée.",
+      "tokens_in": 677,
+      "tokens_out": 777
+    },
+    {
+      "section_id": "LEGISCTA000018532287",
+      "title": "Section 6 : Travaux en espace confiné",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Risque mortel immédiat d'asphyxie/explosion ; vérification préalable et ventilation sont une norme minimale de sécurité physique non substituable.",
+      "tokens_in": 850,
+      "tokens_out": 383
+    },
+    {
+      "section_id": "LEGISCTA000018532237",
+      "title": "Section 1 : Caractéristiques des lieux de travail",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.4",
+      "raison": "Normes essentielles de sécurité structurelle, conformes à la directive 89/654/CEE, protègent contre risques majeurs.",
+      "tokens_in": 1209,
+      "tokens_out": 303
+    },
+    {
+      "section_id": "LEGISCTA000022765089",
+      "title": "Section 2 :  Dispositions générales",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Protège contre risques mortels (électrocution, incendie) ; obligations structurelles non substituables faute d'asymétrie d'information.",
+      "tokens_in": 934,
+      "tokens_out": 262
+    },
+    {
+      "section_id": "LEGISCTA000018532101",
+      "title": "Section 4 : Emploi et stockage  de matières explosives et inflammables",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Obligations to prevent fire and explosion risks are essential for worker physical safety, non-substitutable by private mechanisms.",
+      "tokens_in": 1324,
+      "tokens_out": 272
+    },
+    {
+      "section_id": "LEGISCTA000022765014",
+      "title": "Section 2 : Prescriptions relatives à la conception  et à la réalisation des ins",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Sécurité électrique essentielle pour prévenir électrocution et incendie, risque vital direct, relève du noyau dur santé/sécurité.",
+      "tokens_in": 2150,
+      "tokens_out": 702
+    },
+    {
+      "section_id": "LEGISCTA000018532394",
+      "title": "Section 5 : Stockage ou manipulation de matières inflammables",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.4",
+      "raison": "Prévention incendie/explosion: sécurité physique minimale, obligations EU non substituables.",
+      "tokens_in": 1041,
+      "tokens_out": 464
+    },
+    {
+      "section_id": "LEGISCTA000018531399",
+      "title": "Sous-section 1 : Travaux réalisés à partir d'un plan de travail",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Risk of fatal falls from height, directly addresses physical safety, core EU directive requirements not substitutable.",
+      "tokens_in": 1162,
+      "tokens_out": 376
+    },
+    {
+      "section_id": "LEGISCTA000018531234",
+      "title": "Sous-section 4 : Isolation et dissipation des énergies",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.2",
+      "raison": "Protège la sécurité physique des travailleurs contre les énergies résiduelles, source d'accidents graves. Obligation implicite de la directive Machines.",
+      "tokens_in": 838,
+      "tokens_out": 246
+    },
+    {
+      "section_id": "LEGISCTA000018531202",
+      "title": "Sous-section 2 : Levage et déplacement des travailleurs",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.3",
+      "raison": "Prescriptions de sécurité directes pour éviter chutes et écrasements lors du levage de travailleurs. Relève de la santé physique et constitue un noyau dur non substituable.",
+      "tokens_in": 785,
+      "tokens_out": 623
+    },
+    {
+      "section_id": "LEGISCTA000037007780",
+      "title": "Sous-section 1 : Champ d'application",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Protection des travailleurs en situation d'urgence radiologique, obligation de santé physique et directive Euratom.",
+      "tokens_in": 926,
+      "tokens_out": 314
+    },
+    {
+      "section_id": "LEGISCTA000037008414",
+      "title": "Paragraphe 1 : Moyens organisationnels et techniques",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Protège la santé physique des travailleurs en situation d'urgence radiologique et découle de la directive Euratom 2013/59.",
+      "tokens_in": 771,
+      "tokens_out": 278
+    },
+    {
+      "section_id": "LEGISCTA000037008455",
+      "title": "Paragraphe 2 : Conditions d'intervention",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.4",
+      "raison": "Protection contre les rayonnements ionisants en situation d'urgence relève de la santé-sécurité physique, conformément à la directive 2013/59/Euratom.",
+      "tokens_in": 1364,
+      "tokens_out": 484
+    },
+    {
+      "section_id": "LEGISCTA000037008679",
+      "title": "Paragraphe 3 : Gestion de la surveillance dosimétrique",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Radiation dosimetry monitoring in emergencies is critical for physical health and safety, and is required by EU Directive 2013/59/Euratom, making it non-substitutable.",
+      "tokens_in": 1153,
+      "tokens_out": 562
+    },
+    {
+      "section_id": "LEGISCTA000037008902",
+      "title": "Paragraphe 4 : Suivi de l'état de santé des travailleurs à l'issue d'une situati",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.4",
+      "raison": "Protège la santé physique contre risques radiologiques graves ; conforme à directive UE 2013/59/Euratom sur surveillance médicale post-urgence.",
+      "tokens_in": 972,
+      "tokens_out": 483
+    },
+    {
+      "section_id": "LEGISCTA000037009144",
+      "title": "Paragraphe 5 : Dispositions d'application",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Crucial pour la sécurité sanitaire en situation d'urgence radiologique, transposant la directive Euratom 2013/59.",
+      "tokens_in": 694,
+      "tokens_out": 244
+    },
+    {
+      "section_id": "LEGISCTA000037010863",
+      "title": "Sous-section 1 : Gestion du système d'information et de surveillance de l'exposi",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Système SISERI obligatoire pour la surveillance dosimétrique, imposé par directive Euratom 2013/59 ; essentiel à la santé physique des travailleurs exposés.",
+      "tokens_in": 1934,
+      "tokens_out": 732
+    },
+    {
+      "section_id": "LEGISCTA000022442726",
+      "title": "Sous-section 1 : Catégories de travailleurs",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Valeurs limites pour rayonnements ionisants, protection sanitaire directe, exigée par directive UE 2013/59/Euratom.",
+      "tokens_in": 1125,
+      "tokens_out": 327
+    },
+    {
+      "section_id": "LEGISCTA000037024998",
+      "title": "Sous-section 1 : Valeurs limites d'exposition",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Protège la santé physique des travailleurs contre les rayonnements ionisants ; imposé par la directive 2013/59/Euratom.",
+      "tokens_in": 1131,
+      "tokens_out": 454
+    },
+    {
+      "section_id": "LEGISCTA000037024888",
+      "title": "Sous-section 1 : Mesures de protection collective",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Protection collective contre rayonnements ionisants essentielle à la sécurité physique, imposée par directive UE 2013/59/Euratom.",
+      "tokens_in": 1457,
+      "tokens_out": 256
+    },
+    {
+      "section_id": "LEGISCTA000036992721",
+      "title": "Paragraphe 2 : Vérification périodique",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Risques irréversibles de rayonnements ionisants nécessitent vérifications périodiques obligatoires. Directive UE 2013/59/Euratom impose surveillance. Indispensable au noyau dur.",
+      "tokens_in": 1155,
+      "tokens_out": 262
+    },
+    {
+      "section_id": "LEGISCTA000036994038",
+      "title": "Sous-section 1 : Surveillance dosimétrique individuelle",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Surveillance dosimétrique prévient risques graves (cancers) liés aux rayonnements ionisants, imposée par directive UE 2013/59/Euratom.",
+      "tokens_in": 1017,
+      "tokens_out": 306
+    },
+    {
+      "section_id": "LEGISCTA000036994774",
+      "title": "Paragraphe 2 : Dépassement de valeurs limites",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Directement lié à la santé physique (rayonnements ionisants, risques irréversibles) et obligatoire selon directive Euratom 2013/59.",
+      "tokens_in": 1444,
+      "tokens_out": 271
+    },
+    {
+      "section_id": "LEGISCTA000028141376",
+      "title": "Sous-section 1 : Implantation des installations et des postes de travail",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Risque pyrotechnique en milieu hyperbare : danger vital, mesures spécifiques indispensables pour protection physique des travailleurs.",
+      "tokens_in": 1455,
+      "tokens_out": 597
+    },
+    {
+      "section_id": "LEGISCTA000028141358",
+      "title": "Sous-section 3 : Installations électriques et précaution contre l'électricité st",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Prévention des risques pyrotechniques relève de la sécurité physique critique, non substituable par auto-régulation.",
+      "tokens_in": 1001,
+      "tokens_out": 229
+    },
+    {
+      "section_id": "LEGISCTA000018530488",
+      "title": "Section 1 : Dispositions communes à toutes les activités",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Protège directement la santé physique des travailleurs contre des risques biologiques réels, conformément à la directive UE 2000/54/CE non substituable.",
+      "tokens_in": 1651,
+      "tokens_out": 366
+    },
+    {
+      "section_id": "LEGISCTA000018530474",
+      "title": "Section 2 : Dispositions particulières à certaines activités",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Mesures de confinement face aux agents biologiques graves (groupes 3/4), conformes à la directive UE 2000/54/CE, protégeant la santé physique des travailleurs.",
+      "tokens_in": 1527,
+      "tokens_out": 371
+    },
+    {
+      "section_id": "LEGISCTA000018530877",
+      "title": "Sous-section 6 : Mesures en cas d'accident ou d'incident",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.4",
+      "raison": "Mesures d'urgence pour agents chimiques dangereux : protection immédiate de la santé et sécurité, obligations issues de la directive 98/24/CE.",
+      "tokens_in": 1268,
+      "tokens_out": 491
+    },
+    {
+      "section_id": "LEGISCTA000018530747",
+      "title": "Sous-section 5 : Mesures en cas d'accidents ou d'incidents",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Mesures de protection immédiate en cas d'accident chimique : santé physique des travailleurs et obligations de la directive UE 2004/37/CE.",
+      "tokens_in": 906,
+      "tokens_out": 457
+    },
+    {
+      "section_id": "LEGISCTA000018530719",
+      "title": "Sous-section 1 : Champ d'application et définitions",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.4",
+      "raison": "Amiante cancérogène ; mesures de prévention essentielles pour la santé physique ; obligations issues de la directive UE 2009/148/CE non substituables.",
+      "tokens_in": 1556,
+      "tokens_out": 515
+    },
+    {
+      "section_id": "LEGISCTA000018530699",
+      "title": "Paragraphe 2 : Organisation du travail",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Mesures essentielles de prévention d'un cancérogène avéré, imposées par la directive UE 2009/148/CE, non substituables.",
+      "tokens_in": 922,
+      "tokens_out": 297
+    },
+    {
+      "section_id": "LEGISCTA000025819043",
+      "title": "Paragraphe 2 : Valeur limite d'exposition professionnelle",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.5",
+      "raison": "Protection against asbestos is a critical health and safety issue with irreversible harm. VLEP is required by EU Directive 2009/148/EC and prevents fatal diseases. Non-substitutable.",
+      "tokens_in": 936,
+      "tokens_out": 630
+    },
+    {
+      "section_id": "LEGISCTA000025819033",
+      "title": "Paragraphe 3 : Conditions de mesurage des empoussièrements et de contrôle de la ",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.4",
+      "raison": "Section encadre mesurage amiante, cancérogène avéré, pour prévenir risque sanitaire majeur non substituable, conforme à directive UE 2009/148/CE. Maintien indispensable.",
+      "tokens_in": 1145,
+      "tokens_out": 998
+    },
+    {
+      "section_id": "LEGISCTA000018530691",
+      "title": "Paragraphe 3 : Valeur limite d'exposition professionnelle",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Protège la santé physique contre un risque mortel (amiante) ; conforme à la directive UE 2009/148/EC.",
+      "tokens_in": 1117,
+      "tokens_out": 273
+    },
+    {
+      "section_id": "LEGISCTA000018530687",
+      "title": "Paragraphe 4 : Contrôle des niveaux d'empoussièrement",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.3",
+      "raison": "Protection essentielle contre un cancérogène avéré ; mesures techniques et organisationnelles critiques pour prévenir l'exposition.",
+      "tokens_in": 1841,
+      "tokens_out": 344
+    },
+    {
+      "section_id": "LEGISCTA000025818946",
+      "title": "Paragraphe 8 : Traitement des déchets",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Protège contre des risques sanitaires irréversibles (amiante). Obligations UE non substituables. Suppression augmenterait expositions mortelles.",
+      "tokens_in": 918,
+      "tokens_out": 186
+    },
+    {
+      "section_id": "LEGISCTA000025818939",
+      "title": "Paragraphe 9 : Protection de l'environnement du chantier",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Mesure critique de santé publique et travailleur contre amiante, imposée par directive UE 2009/148/EC, non substituable.",
+      "tokens_in": 768,
+      "tokens_out": 921
+    },
+    {
+      "section_id": "LEGISCTA000018530661",
+      "title": "Paragraphe 1 : Champ d'application",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.2",
+      "raison": "Protège contre un cancérogène mortel, obligatoire via directive UE 2009/148/CE, aucun substitut viable.",
+      "tokens_in": 649,
+      "tokens_out": 412
+    },
+    {
+      "section_id": "LEGISCTA000025818907",
+      "title": "Paragraphe 4 : Plan de démolition, de retrait   ou d'encapsulage",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.5",
+      "raison": "Protège directement la santé physique contre l'amiante, risque majeur. Obligations issues de directives UE non substituables.",
+      "tokens_in": 1479,
+      "tokens_out": 441
+    },
+    {
+      "section_id": "LEGISCTA000018530645",
+      "title": "Paragraphe 4 : Plan de démolition, de retrait ou de confinement",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "La gestion de l'amiante est un risque majeur pour la santé ; l'obligation de plan est essentielle et découle de la directive UE 2009/148/CE.",
+      "tokens_in": 1464,
+      "tokens_out": 234
+    },
+    {
+      "section_id": "LEGISCTA000018530589",
+      "title": "Paragraphe 1 : Champ d'application",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Asbestos exposure is a proven carcinogen with long latency; EU directive 2009/148/EC imposes specific obligations.",
+      "tokens_in": 665,
+      "tokens_out": 236
+    },
+    {
+      "section_id": "LEGISCTA000018530584",
+      "title": "Paragraphe 2 : Définition d'un mode opératoire",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.4",
+      "raison": "Asbestos exposure causes fatal diseases; EU Directive 2009/148/EC requires strict procedures; non-substitutable for worker safety.",
+      "tokens_in": 1288,
+      "tokens_out": 531
+    },
+    {
+      "section_id": "LEGISCTA000018532602",
+      "title": "Section 1 : Travaux interdits",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Protège la santé physique contre risques mortels (amiante, chimiques, radiations) ; imposé par directives UE (89/391, 2004/37).",
+      "tokens_in": 1325,
+      "tokens_out": 361
+    },
+    {
+      "section_id": "LEGISCTA000022849151",
+      "title": "Section 1 : Champ d'application et définitions",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Risque vital direct (électrocution, incendie) ; noyau dur santé/sécurité physique du travailleur.",
+      "tokens_in": 1007,
+      "tokens_out": 185
+    },
+    {
+      "section_id": "LEGISCTA000022849136",
+      "title": "Section 2 : Obligations générales de l'employeur",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.5",
+      "raison": "Protège la sécurité physique des travailleurs contre les risques électriques directs (électrocution, incendie).",
+      "tokens_in": 842,
+      "tokens_out": 524
+    },
+    {
+      "section_id": "LEGISCTA000022849127",
+      "title": "Section 3 : Prescriptions particulières",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Protège la vie et l'intégrité physique contre des risques électriques mortels ; non substituable par des règles générales.",
+      "tokens_in": 1217,
+      "tokens_out": 250
+    },
+    {
+      "section_id": "LEGISCTA000018529330",
+      "title": "Sous-section 1 : Chutes de personnes.",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.3",
+      "raison": "Prévention des chutes de personnes est essentielle à la sécurité physique, non substituable par des mécanismes contractuels.",
+      "tokens_in": 1097,
+      "tokens_out": 669
+    },
+    {
+      "section_id": "LEGISCTA000018529234",
+      "title": "Sous-section 2 : Ventilation.",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Mesures de sécurité physique critiques pour prévenir asphyxie, explosions et silicose, non substituables par des mécanismes alternatifs.",
+      "tokens_in": 1353,
+      "tokens_out": 346
+    },
+    {
+      "section_id": "LEGISCTA000018528921",
+      "title": "Sous-section 3 : Activités de confinement et de retrait d'amiante et activités e",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Protection contre cancérogène mortel, santé physique critique, obligations UE directes.",
+      "tokens_in": 836,
+      "tokens_out": 249
+    },
+    {
+      "section_id": "LEGISCTA000018527435",
+      "title": "Section 1 : Arrêt de travaux.",
+      "verdict": "CONFIRME_INDISPENSABLE",
+      "categorie_nouveau_code": "III.1",
+      "raison": "Encadre l'arrêt immédiat pour danger grave et imminent, essentiel à la protection physique des travailleurs, non substituable.",
+      "tokens_in": 1264,
+      "tokens_out": 417
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "I": {
+    "error": "None"
+  },
+  "II": {
+    "couverture_globale": "PARTIELLE",
+    "directives_non_couvertes": [
+      {
+        "directive": "2006/54/CE",
+        "obligation_manquante": "Principe d'égalité de traitement entre hommes et femmes en matière de rémunération et conditions de travail",
+        "article_recommande": "Art. L.II.X : À travail égal, salaire égal. Tout employeur assure l'égalité de rémunération entre femmes et hommes pour un même travail ou un travail de valeur égale. Les différences de salaire fondées sur le sexe sont interdites."
+      },
+      {
+        "directive": "2022/2041/UE",
+        "obligation_manquante": "Fixation de salaires minimaux adéquats et transparence",
+        "article_recommande": "Art. L.II.Y : Un salaire minimum légal est fixé par décret. Il est revalorisé annuellement selon une procédure transparente impliquant les partenaires sociaux."
+      },
+      {
+        "directive": "1999/70/CE",
+        "obligation_manquante": "Encadrement des contrats à durée déterminée (durée maximale, renouvellement, non-discrimination)",
+        "article_recommande": "Art. L.II.Z : Un contrat à durée déterminée ne peut excéder 18 mois renouvellements inclus. Il garantit au salarié une rémunération et des droits équivalents à ceux d'un salarié permanent à poste comparable."
+      }
+    ],
+    "gold_plating_detecte": [],
+    "verdict_synthese": "Couverture partielle : 3 directives UE non transposées (2006/54, 2022/2041, 1999/70). Aucun gold-plating identifié. Ajouter articles sur l'égalité HF, salaire minimal et CDD."
+  },
+  "III": {
+    "error": "None"
+  },
+  "IV": {
+    "couverture_globale": "PARTIELLE",
+    "directives_non_couvertes": [
+      {
+        "directive": "Dir 2001/23",
+        "obligation_manquante": "Information et consultation des représentants des travailleurs en cas de transfert d'entreprise (art. 7). Aucun article ne prévoit cette obligation.",
+        "article_recommande": "L.IV.5-11 : En cas de transfert d'entreprise au sens de la directive 2001/23/CE, l'employeur informe et consulte les représentants du personnel sur les aspects juridiques, économiques et sociaux du transfert, conformément à l'article 7 de ladite directive."
+      }
+    ],
+    "gold_plating_detecte": [
+      {
+        "article_num": "L.IV.2-2",
+        "raison": "Prévoit la nullité du licenciement et le renversement de la charge de la preuve, ce qui va au-delà de la « protection suffisante » exigée par Dir 2002/14/CE art. 7 et Dir 2009/38/CE art. 10."
+      },
+      {
+        "article_num": "L.IV.3-1",
+        "raison": "Idem L.IV.2-2 : protection renforcée par nullité et renversement de la charge, non exigés par les directives."
+      },
+      {
+        "article_num": "L.IV.2-3",
+        "raison": "Idem, protection spéciale pour mandats européens avec nullité et renversement, non exigés par Dir 2001/86/CE art. 10, Dir 2003/72/CE art. 10, Dir 2019/2121 art. 127."
+      },
+      {
+        "article_num": "L.IV.6-3",
+        "raison": "Idem, protection contre licenciement discriminatoire avec nullité et renversement, non exigés par Dir 2001/86/CE art. 11, Dir 2003/72/CE art. 11, Dir 2005/56/CE art. 16."
+      },
+      {
+        "article_num": "L.IV.7-1",
+        "raison": "Idem, protection dans sociétés transnationales avec nullité et renversement, non exigés par les directives mentionnées."
+      },
+      {
+        "article_num": "L.IV.5-5",
+        "raison": "Le calcul des sièges basé sur des tranches de 10% de l'effectif total ne correspond pas au barème dégressif de l'annexe 1 de Dir 2009/38/CE, créant une règle plus favorable ou différente non requise."
+      }
+    ],
+    "verdict_synthese": "Le livre IV couvre la plupart des directives, mais omet l'obligation d'information-consultation en cas de transfert (Dir 2001/23). Présence de gold-plating dans la protection contre le licenciement (nullité/renversement) et le calcul des sièges du CEE."
+  },
+  "V": {
+    "couverture_globale": "COMPLETE",
+    "directives_non_couvertes": [],
+    "gold_plating_detecte": [
+      {
+        "article_num": "L.V.2-2",
+        "raison": "Impose des conditions de recherche active d'emploi et de formation pour le bénéfice de l'indemnisation chômage, ce qui va au-delà des exigences de la directive 2008/94/CE relative à l'insolvabilité (AGS). Cette directive ne concerne pas les conditions des allocations chômage."
+      }
+    ],
+    "verdict_synthese": "Toutes les directives listées sont couvertes. Un cas de gold-plating est identifié : l'article L.V.2-2 impose des conditions non requises par la directive 2008/94/CE. Aucune directive non couverte."
+  },
+  "VI": {
+    "couverture_globale": "COMPLETE",
+    "directives_non_couvertes": [],
+    "gold_plating_detecte": [],
+    "verdict_synthese": "Aucune directive UE pertinente pour ce livre. Les dispositions transitoires sont purement nationales. Couverture totale."
+  }
+}
